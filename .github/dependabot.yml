@@ -13,6 +13,12 @@ updates:
 
     open-pull-requests-limit: 10
 
+    # Major bumps (Express 5, Sentry, Vaadin, TS 7, ESLint 10...) need manual,
+    # per-package migration for this NodeCG app; upgrade them deliberately.
+    ignore:
+      - dependency-name: "*"
+        update-types: ["version-update:semver-major"]
+
     groups:
       minor-and-patch:
         update-types:

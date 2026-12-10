@@ -140,7 +140,7 @@
     "prettier": "^3.10.2",
     "puppeteer": "^25.19.0",
     "replace-in-file": "^6.3.5",
-    "simple-git": "^4.2.0",
+    "simple-git": "^4.2.1",
     "sinon": "^14.0.2",
     "ts-node": "^10.9.2",
     "tsx": "^4.23.15",
